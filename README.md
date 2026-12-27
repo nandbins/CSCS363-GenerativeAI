@@ -73,7 +73,7 @@ By the end of the course you can:
 ## Table of Contents
 
 | The course | Setting up | Reference |
-|:--|:--|:--|:--|
+|:--|:--|:--|
 | [About the Course](#about-the-course)<br/>[Course Roadmap](#course-roadmap)<br/>[How to Get the Most out of this Course](#how-to-get-the-most-out-of-this-course)<br/>[Lecture Catalog](#lecture-catalog)<br/>[Programming Assignments](#programming-assignments)<br/>[Models: in the Cloud and on Your Machine](#models-in-the-cloud-and-on-your-machine) | [Repository Structure](#repository-structure)<br/>[Prerequisites](#prerequisites)<br/>[Quick Start](#quick-start)<br/>[Detailed Setup](#detailed-setup)<br/>[API Keys](#api-keys-accounts-and-setup)<br/>[Optional Tools](#optional-tools-for-specific-lectures)<br/>[Google Colab](#running-the-notebooks-on-google-colab) | [Free Tiers and Rate Limits](#free-tiers-rate-limits-and-shared-servers)<br/>[Daily Workflow](#daily-workflow)<br/>[Troubleshooting](#troubleshooting) | 
 ## Course Roadmap
 
