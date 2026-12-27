@@ -1,15 +1,14 @@
 <a id="readme-top"></a>
 
-<h1 align="center">Generative and Agentic AI with Arif Butt</h1>
+<h1 align="center">Generative AI @ FCCU</h1>
 
 <p align="center">
   <b>From your first API call to a language model, to AI agents that you build, secure, deploy and connect.</b><br/>
-  A hands-on course in 56 Jupyter notebooks by <a href="#meet-your-instructor">Dr. Muhammad Arif Butt</a>,<br/>
-  Department of Data Science, University of the Punjab, Lahore.
+  A hands-on course in 36 Jupyter notebooks by Muhammad Rauf Butt</a>,<br/>
+  Department of Computer Science FCCU, Lahore.
 </p>
 
 <p align="center">
-  <b>New here? Start with the <a href="https://arifpucit.github.io/agentic-ai-roadmap/">Course Roadmap</a>:</b><br/>
   one page that shows the whole course, the 4 stages and 11 parts, what every notebook teaches,<br/>
   the skills of each stage, the programming assignments and project ideas.
 </p>
