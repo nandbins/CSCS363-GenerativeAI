@@ -1,11 +1,11 @@
 <a id="readme-top"></a>
 
-<h1 align="center">Generative AI with Rauf Butt</h1>
+<h1 align="center">Generative and Agentic AI with Arif Butt</h1>
 
 <p align="center">
   <b>From your first API call to a language model, to AI agents that you build, secure, deploy and connect.</b><br/>
-  A hands-on course by Muhammad Rauf Butt</a>,<br/>
-  Department of Computer Science Forman Christian College University, Lahore.
+  A hands-on course in 56 Jupyter notebooks by <a href="#meet-your-instructor">Dr. Muhammad Arif Butt</a>,<br/>
+  Department of Data Science, University of the Punjab, Lahore.
 </p>
 
 <p align="center">
@@ -39,17 +39,17 @@
 
 ## About the Course
 
-This is the companion repository of the **Generative AI** course by Muhammad Rauf Butt (Department of Computer Science, Forman Christian College University). Its **36 hands-on Jupyter notebooks** (Lec_00 to Lec_35, plus Lec_11A) take you from your first API call to a large language model, through the internals of Transformers, fine-tuning and Retrieval-Augmented Generation, all the way to building, securing, deploying AI apps.
+This is the companion repository of the **Generative and Agentic AI** course by Dr. Muhammad Arif Butt (Department of Data Science, University of the Punjab). Its **56 hands-on Jupyter notebooks** (Lec_00 to Lec_54, plus Lec_11A) take you from your first API call to a large language model, through the internals of Transformers, fine-tuning and Retrieval-Augmented Generation, all the way to building, securing, deploying and connecting AI agents with MCP, skills, sub-agents, the A2A protocol and agent frameworks.
 
-Every notebook is self-contained, runs top to bottom, and uses **free tiers wherever possible** (Groq, Hugging Face, Google AI Studio, OpenRouter). Along the way you also download **more than 20 open-weight models** and run them on your own computer, with no API key and no cost per call.
+Every notebook is self-contained, runs top to bottom, and uses **free tiers wherever possible** (Groq, Hugging Face, Google AI Studio, OpenRouter). Along the way you also download **more than 40 open-weight models** and run them on your own computer, with no API key and no cost per call.
 
 <table align="center">
 <tr>
-<td align="center"><b>36</b><br/>notebooks</td>
+<td align="center"><b>56</b><br/>notebooks</td>
 <td align="center"><b>11 parts</b><br/>in 4 stages</td>
 <td align="center"><b>4</b><br/>programming<br/>assignments</td>
-<td align="center"><b>20+</b><br/>open-weight models<br/>on your machine</td>
-<td align="center"><b>~1000</b><br/>interview questions<br/>with answers</td>
+<td align="center"><b>40+</b><br/>open-weight models<br/>on your machine</td>
+<td align="center"><b>~1,300</b><br/>interview questions<br/>with answers</td>
 <td align="center"><b>7</b><br/>API keys,<br/>5 of them free</td>
 </tr>
 </table>
@@ -62,15 +62,19 @@ By the end of the course you can:
 - **Work across modalities.** Classify, detect, caption and generate images, transcribe and synthesise speech, and build and deploy apps around these models.
 - **Explain what happens inside.** Follow a prompt through tokenization, embeddings and the Transformer to the next token, and fine-tune a model with LoRA and QLoRA.
 - **Ground a model in your own data.** Build a RAG application with LangChain and a vector database, and evaluate its retrieval and its answers.
+- **Build agents that act safely.** Give a model tools and a ReAct loop, then protect it with permissions, guardrails, hooks and sandboxes.
+- **Connect and scale agents.** Use and build MCP servers, extend agents with skills and sub-agents, connect them with the A2A protocol, and build them with LangChain, Deep Agents and the OpenAI Agents SDK.
 
 ### Course facts
 
 <table>
-<tr><td><b>Level</b></td><td>Undergraduate</td></tr>
+<tr><td><b>Level</b></td><td>Undergraduate and graduate</td></tr>
 <tr><td><b>Models in the cloud</b></td><td>OpenAI, Anthropic and Google (frontier models); Groq, OpenRouter and Hugging Face (open-weight models)</td></tr>
-<tr><td><b>Tools</b></td><td>Python 3.12, <code>uv</code>, Jupyter Lab, Hugging Face, Ollama, Gradio, LangChain, ChromaDB</td></tr>
+<tr><td><b>Tools</b></td><td>Python 3.12, <code>uv</code>, Jupyter Lab, Hugging Face, Ollama, Gradio, LangChain, ChromaDB, MCP, Docker</td></tr>
 <tr><td><b>Cost</b></td><td>Most of the course runs on free tiers. The lectures that use OpenAI or Anthropic models need pre-paid credit: about US$5 for each provider is enough for the whole course</td></tr>
-<tr><td><b>Programming assignments</b></td><td>Four, one at the end of each stage: a multimodal assistant (split into 4 sub sections), a fine-tuned model, and a voice-enabled RAG assistant (see <a href="#programming-assignments">Programming Assignments</a>)</td></tr>
+<tr><td><b>Programming assignments</b></td><td>Four, one at the end of each stage: a multimodal assistant, a fine-tuned model, a voice-enabled RAG assistant and an AI coding agent (see <a href="#programming-assignments">Programming Assignments</a>)</td></tr>
+<tr><td><b>Lecture slides</b></td><td><a href="https://arifbutt.me/courses">arifbutt.me/courses</a></td></tr>
+<tr><td><b>Video lectures</b></td><td><a href="https://youtube.com/learnwitharif">Learn with Arif on YouTube</a></td></tr>
 </table>
 
 ## Table of Contents
@@ -81,11 +85,11 @@ By the end of the course you can:
 
 ## Course Roadmap
 
-The course has **eleven parts** in **three stages**. Each stage builds on the one before it: first you *use* AI models, then you *understand and adapt* them, and then you *connect them to your own data*. Every stage ends with a [programming assignment](#programming-assignments): a complete project that you build yourself with what the stage taught.
+The course has **eleven parts** in **four stages**. Each stage builds on the one before it: first you *use* AI models, then you *understand and adapt* them, then you *connect them to your own data*, and finally you *let them act* as agents. Stages 1 to 3 are the **Generative AI** half of the course, and stage 4 is the **Agentic AI** half. Every stage ends with a [programming assignment](#programming-assignments): a complete project that you build yourself with what the stage taught.
 
-<p align="center"><img src="images/readme-fig-01.png" width="100%" alt="The course roadmap: 36 notebooks in 11 parts and 4 stages, each stage ending with a programming assignment"></p>
+<p align="center"><img src="images/readme-fig-01.png" width="100%" alt="The course roadmap: 56 notebooks in 11 parts and 4 stages, each stage ending with a programming assignment"></p>
 
-Click a part number to jump to its lectures in the [Lecture Catalog](#lecture-catalog). The same roadmap is also a web page that you can click through, the **[Generative AI Roadmap](https://arifpucit.github.io/agentic-ai-roadmap/)**: it has a page for every stage and every part, and a search over all the topics of the course.
+Click a part number to jump to its lectures in the [Lecture Catalog](#lecture-catalog). The same roadmap is also a web page that you can click through, the **[Generative and Agentic AI Roadmap](https://arifpucit.github.io/agentic-ai-roadmap/)**: it has a page for every stage and every part, and a search over all the topics of the course.
 
 | Stage | Part | Lectures | Theme | Highlights |
 |:--|:--:|:--|:--|:--|
@@ -923,12 +927,12 @@ Found a problem or have a suggestion? Feel free to:
 
 ## Meet Your Instructor
 
-**Muhammad Rauf Butt**<br/>
-Assistant Professor, Department of Computer Science, Forman Christian College University, Lahore
+**Dr. Muhammad Arif Butt**<br/>
+Assistant Professor, Department of Data Science, University of the Punjab, Lahore
 
 <table>
 <tr><td><b>Education</b></td><td>Graduate of the Pakistan Military Academy, Kakul<br/>MPhil Computer Science, University of the Punjab, Lahore<br/>PhD Computer Science, University of the Punjab, Lahore</td></tr>
-<tr><td><b>Experience</b></td><td>Pakistan Army: field, staff and instructional posts<br/>Assistant Professor, Department of Computer Science, Forman Christian College University<br/>Founder of <a href="https://excaliat.com/en">Excaliat</a> and of <a href="https://falconhunt.org/">FalconHunt</a><br/>Co-Founder of <a href="https://tboxsolutionz.com/">Tbox Solutionz</a></td></tr>
+<tr><td><b>Experience</b></td><td>Pakistan Army: field, staff and instructional posts<br/>Assistant Professor, Department of Data Science<br/>Founder of <a href="https://excaliat.com/en">Excaliat</a> and of <a href="https://falconhunt.org/">FalconHunt</a><br/>Co-Founder of <a href="https://tboxsolutionz.com/">Tbox Solutionz</a></td></tr>
 <tr><td><b>Research interests</b></td><td>Embedded and real-time operating systems<br/>Vulnerability analysis, binary exploitation and exploit development<br/>AI-driven cybersecurity and securing AI systems</td></tr>
 <tr><td><b>Connect</b></td><td><a href="mailto:arif@pucit.edu.pk">arif@pucit.edu.pk</a> &nbsp;·&nbsp; <a href="https://arifbutt.me">Website</a> &nbsp;·&nbsp; <a href="https://youtube.com/learnwitharif">YouTube</a> &nbsp;·&nbsp; <a href="https://github.com/arifpucit">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/dr-arif-butt/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://huggingface.co/arif-butt">Hugging Face</a></td></tr>
 </table>
