@@ -77,11 +77,11 @@ By the end of the course you can:
 | [About the Course](#about-the-course)<br/>[Course Roadmap](#course-roadmap)<br/>[How to Get the Most out of this Course](#how-to-get-the-most-out-of-this-course)<br/>[Lecture Catalog](#lecture-catalog)<br/>[Programming Assignments](#programming-assignments)<br/>[Models: in the Cloud and on Your Machine](#models-in-the-cloud-and-on-your-machine) | [Repository Structure](#repository-structure)<br/>[Prerequisites](#prerequisites)<br/>[Quick Start](#quick-start)<br/>[Detailed Setup](#detailed-setup)<br/>[API Keys](#api-keys-accounts-and-setup)<br/>[Optional Tools](#optional-tools-for-specific-lectures)<br/>[Google Colab](#running-the-notebooks-on-google-colab) | [Free Tiers and Rate Limits](#free-tiers-rate-limits-and-shared-servers)<br/>[Daily Workflow](#daily-workflow)<br/>[Troubleshooting](#troubleshooting) | 
 ## Course Roadmap
 
-The course has **eleven parts** in **four stages**. Each stage builds on the one before it: first you *use* AI models, then you *understand and adapt* them, then you *connect them to your own data*, and finally you *let them act* as agents. Stages 1 to 3 are the **Generative AI** half of the course, and stage 4 is the **Agentic AI** half. Every stage ends with a [programming assignment](#programming-assignments): a complete project that you build yourself with what the stage taught.
+The course has **eleven parts** in **three stages**. Each stage builds on the one before it: first you *use* AI models, then you *understand and adapt* them, and finally you *connect them to your own data*. Every stage ends with a [programming assignment](#programming-assignments): a complete project that you build yourself with what the stage taught.
 
-<p align="center"><img src="images/readme-fig-01.png" width="100%" alt="The course roadmap: 56 notebooks in 11 parts and 4 stages, each stage ending with a programming assignment"></p>
+<p align="center"><img src="images/readme-fig-01.png" width="100%" alt="The course roadmap: 36 notebooks in 11 parts and 3 stages, each stage ending with a programming assignment"></p>
 
-Click a part number to jump to its lectures in the [Lecture Catalog](#lecture-catalog). The same roadmap is also a web page that you can click through, the **[Generative and Agentic AI Roadmap](https://arifpucit.github.io/agentic-ai-roadmap/)**: it has a page for every stage and every part, and a search over all the topics of the course.
+Click a part number to jump to its lectures in the [Lecture Catalog](#lecture-catalog). 
 
 | Stage | Part | Lectures | Theme | Highlights |
 |:--|:--:|:--|:--|:--|
