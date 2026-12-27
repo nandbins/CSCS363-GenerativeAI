@@ -15,7 +15,7 @@
 
 <div align="center">
 
-[![Notebooks](https://img.shields.io/badge/Notebooks-56-informational.svg)](#lecture-catalog)
+[![Notebooks](https://img.shields.io/badge/Notebooks-36-informational.svg)](#lecture-catalog)
 [![Local models](https://img.shields.io/badge/Local%20open--weight%20models-40%2B-orange.svg)](#open-weight-models-that-run-on-your-machine)
 [![Python](https://img.shields.io/badge/Python-3.12-yellow.svg)](https://www.python.org/downloads/)
 [![Package Manager](https://img.shields.io/badge/env-uv-purple.svg)](https://github.com/astral-sh/uv)
