@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  one page that shows the whole course, the 4 stages and 11 parts, what every notebook teaches,<br/>
+  one page that shows the whole course, the 3 stages and 7 parts, what every notebook teaches,<br/>
   the skills of each stage, the programming assignments and project ideas.
 </p>
 
@@ -43,8 +43,8 @@ Every notebook is self-contained, runs top to bottom, and uses **free tiers wher
 <table align="center">
 <tr>
 <td align="center"><b>36</b><br/>notebooks</td>
-<td align="center"><b>11 parts</b><br/>in 4 stages</td>
-<td align="center"><b>4</b><br/>programming<br/>assignments</td>
+<td align="center"><b>7 parts</b><br/>in 4 stages</td>
+<td align="center"><b>3</b><br/>programming<br/>assignments</td>
 <td align="center"><b>40+</b><br/>open-weight models<br/>on your machine</td>
 <td align="center"><b>~1,000</b><br/>interview questions<br/>with answers</td>
 <td align="center"><b>7</b><br/>API keys,<br/>5 of them free</td>
@@ -79,7 +79,7 @@ By the end of the course you can:
 
 The course has **eleven parts** in **three stages**. Each stage builds on the one before it: first you *use* AI models, then you *understand and adapt* them, and finally you *connect them to your own data*. Every stage ends with a [programming assignment](#programming-assignments): a complete project that you build yourself with what the stage taught.
 
-<p align="center"><img src="images/readme-fig-01.png" width="100%" alt="The course roadmap: 36 notebooks in 11 parts and 3 stages, each stage ending with a programming assignment"></p>
+<p align="center"><img src="F:/Gen_AI_CSCS-363/images/readme-fig-01.png" width="100%" alt="The course roadmap: 36 notebooks in 11 parts and 3 stages, each stage ending with a programming assignment"></p>
 
 Click a part number to jump to its lectures in the [Lecture Catalog](#lecture-catalog). 
 
