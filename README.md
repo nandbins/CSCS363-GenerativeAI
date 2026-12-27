@@ -106,7 +106,7 @@ All the notebooks follow one pattern, so you always know where you are:
 1. **Learning agenda.** The numbered list of sections at the top. Read it first: it is the plan of the lecture.
 2. **Concepts.** Short explanations with figures, one numbered section per idea.
 3. **Hands-on examples.** Code cells that you run in order. Most outputs are saved in the notebook, so you can also read a lecture on GitHub before you run anything.
-4. **Interview questions.** 48 of the 56 notebooks end with questions on that lecture, about 1,300 in all. Each answer stays hidden until you click its question.
+4. **Interview questions.** About 1,000 in all. Each answer stays hidden until you click its question.
 
 ### A routine for every lecture
 
@@ -148,11 +148,11 @@ Sign up for keys and install software a few days before the part that needs them
 
 ## Lecture Catalog
 
-All notebooks live in [`Notebooks/`](Notebooks). The **Keys** column lists the API keys a notebook reads from `keys/.env` (see [API Keys](#api-keys-accounts-and-setup)); a dash means none. ² Lec_05 reads its key from the Colab or Kaggle secrets panel, not from `keys/.env`. A [programming assignment](#programming-assignments) follows the last part of each stage.
+All notebooks live in [`Notebooks/`](Notebooks). The **Keys** column lists the API keys a notebook reads from `keys/.env` (see [API Keys](#api-keys-accounts-and-setup)); a dash means none. ² Lec_05 reads its key from the Colab or Kaggle secrets panel, not from `keys/.env`. A [programming assignment](#programming-assignments) follows once a stage is finished.
 
-### Part 0 and 1: Set-up, Frontier Models and Prompting
+### Part 1: Set-up, Frontier Models and Prompting
 
-| Lec | Notebook | What you learn | Keys |
+| No | Notebook | What you learn | Keys |
 |:--:|:--|:--|:--|
 | 00 | [Setting up Lab Environment](Notebooks/Lec_00_%28Setting_up_Lab_Environment%29.ipynb) | Jupyter recap, installing the tools, building the course environment with `uv`, hardware check, a 109-package health check | – |
 | 01 | [Hello to OpenAI Text-Based Models](Notebooks/Lec_01_%28Hello_to_OpenAI_Text_Based_Models%29.ipynb) | The OpenAI SDK and the `Responses` API, its arguments, hands-on examples | OpenAI |
@@ -162,7 +162,7 @@ All notebooks live in [`Notebooks/`](Notebooks). The **Keys** column lists the A
 
 ### Part 2: Open-Source Models and LLM Apps
 
-| Lec | Notebook | What you learn | Keys |
+| No | Notebook | What you learn | Keys |
 |:--:|:--|:--|:--|
 | 05 | [A Hello to Google Colab and Kaggle](Notebooks/Lec_05_%28A_Hello_to_Google_Colab%29.ipynb) | Platforms for running ML/DL code, Google Colab and Kaggle notebooks, secrets on each, free and paid compute compared | OpenAI ² |
 | 06 | [A Walk-Through of the Hugging Face Hub](Notebooks/Lec_06_%28A_Walk_Through_of_Hugging_Face_Hub%29.ipynb) | The Hugging Face ecosystem: models, datasets, Spaces and Buckets | HF |
@@ -176,17 +176,17 @@ All notebooks live in [`Notebooks/`](Notebooks). The **Keys** column lists the A
 
 ### Part 3: Multi-Modality and Evaluation
 
-| Lec | Notebook | What you learn | Keys |
+| No | Notebook | What you learn | Keys |
 |:--:|:--|:--|:--|
 | 13 | [Multi-Modality of AI Models I](Notebooks/Lec_13_%28Multi_Modality_of_AI_Models_I%29.ipynb) | Computer vision through its history: pixels and filters, CNN classification, YOLO detection and segmentation, faces, OCR, ViT, CLIP and SigLIP 2, captioning, cloud and local vision-language models, image generation | OpenAI, Anthropic |
 | 14 | [Multi-Modality of AI Models II](Notebooks/Lec_14_%28Multi_Modality_of_AI_Models_II%29.ipynb) | Audio AI: spectrograms, sound classification, voice activity detection, wav2vec2, CLAP, Whisper, audio LLMs, text-to-speech and voice cloning, a voice-assistant project, video understanding and generation | Groq, Google, OpenAI |
 | 15 | [From ML Metrics to LLM Evaluation](Notebooks/Lec_15_%28From_ML_Metrics_to_LLM_Evaluation_Benchmarks_and_Leaderboards%29.ipynb) | Choosing a model, scaling laws, classical metrics, why LLM evaluation differs, evaluation tiers, benchmarks and leaderboards | OpenAI |
 
-> **Programming Assignment 1** comes here, at the end of stage 1: [Multimodal AI Assistant](https://drive.google.com/file/d/1JTZuilOv_tKGzj3nEQ6WDqpP3l9qkEqw/view?usp=sharing). You build one assistant in five versions, as a team on GitHub: chat, memory, voice, vision and drawing. See [Programming Assignments](#programming-assignments).
+
 
 ### Part 4: Under the Hood
 
-| Lec | Notebook | What you learn | Keys |
+| No | Notebook | What you learn | Keys |
 |:--:|:--|:--|:--|
 | 16 | [Hands-on Tokenization](Notebooks/Lec_16_%28Hands_on_Understanding_of_Tokenization%29.ipynb) | Classical and LLM tokenizers, Hugging Face tokenizers for base and chat models | – |
 | 17 | [Hands-on Vectorization](Notebooks/Lec_17_%28Hands_on_Understanding_of_Vectorization%29.ipynb) | Frequency- and prediction-based vectorization, SentenceTransformers and OpenAI embeddings, t-SNE | OpenAI |
@@ -197,7 +197,7 @@ All notebooks live in [`Notebooks/`](Notebooks). The **Keys** column lists the A
 
 ### Part 5: Fine-Tuning
 
-| Lec | Notebook | What you learn | Keys |
+| No | Notebook | What you learn | Keys |
 |:--:|:--|:--|:--|
 | 22 | [Fine-Tuning LLMs I](Notebooks/Lec_22_%28Fine_Tuning_LLMs_I%29.ipynb) | Pre-training vs. fine-tuning, fine-tuning strategies, a deep dive into LoRA | – |
 | 23 | [Fine-Tuning LLMs II](Notebooks/Lec_23_%28Fine_Tuning_LLMs_II%29.ipynb) | Quantization (INT8, INT4, NF4), QLoRA, paged optimizers, memory comparisons | – |
@@ -208,11 +208,10 @@ All notebooks live in [`Notebooks/`](Notebooks). The **Keys** column lists the A
 > [!NOTE]
 > Lec_24 to Lec_26 train a model and need an NVIDIA GPU: use your own machine or a free T4 GPU on Google Colab.
 
-> **Programming Assignment 2** comes here, at the end of stage 2: [Fine-Tuning a Small Language Model](https://drive.google.com/file/d/1eD6IopWmaqb1rVGeVYFbdXNMunvTSK_N/view?usp=sharing). You make your own dataset, fine-tune a small model on it with LoRA or QLoRA on a free Colab GPU, measure what the fine-tuning changed, and publish the model on Hugging Face. See [Programming Assignments](#programming-assignments).
 
 ### Part 6: Databases
 
-| Lec | Notebook | What you learn | Keys |
+| No | Notebook | What you learn | Keys |
 |:--:|:--|:--|:--|
 | 27 | [Modern DB Landscape](Notebooks/Lec_27_%28Modern_DB_Landscape%29.ipynb) | SQL, NoSQL and vector databases; hands-on MySQL and SQLite | – |
 | 28 | [Hands-on MongoDB](Notebooks/Lec_28_%28Hands_on_MongoDB%29.ipynb) | MongoDB via `mongosh`, Compass, `pymongo` and MongoDB Atlas | – |
@@ -220,7 +219,7 @@ All notebooks live in [`Notebooks/`](Notebooks). The **Keys** column lists the A
 
 ### Part 7: LangChain and Retrieval-Augmented Generation
 
-| Lec | Notebook | What you learn | Keys |
+| No | Notebook | What you learn | Keys |
 |:--:|:--|:--|:--|
 | 30 | [LangChain and its Models Component](Notebooks/Lec_30_%28Overview_of_LangChain_and_its_Models_Component%29.ipynb) | Why LangChain, closed- and open-source chat models, images in and out, embedding models | Groq, OpenRouter (OpenAI, Anthropic, Google optional) |
 | 31 | [LangChain Prompts](Notebooks/Lec_31_%28LangChain_Prompts_Components%29.ipynb) | `PromptTemplate` and `ChatPromptTemplate` | Groq |
@@ -232,40 +231,6 @@ All notebooks live in [`Notebooks/`](Notebooks). The **Keys** column lists the A
 | 37 | [LangChain Retrievers](Notebooks/Lec_37_%28LangChain_Retrievers%29.ipynb) | Vector-store and other retrievers, query rewriting, re-ranking, keyword and hybrid search | Groq |
 | 38 | [Building and Evaluating RAG Apps](Notebooks/Lec_38_%28Building_and_Evaluating_RAG_Apps%29.ipynb) | The complete RAG pipeline, a RAG app over a YouTube lecture built stage by stage, failure modes, evaluating retrieval and generation with an LLM judge, RAGAS and DeepEval | Groq |
 
-> **Programming Assignment 3** comes here, at the end of stage 3: [Voice-Enabled Hybrid RAG Assistant](https://drive.google.com/file/d/1ZA14AxV_I0Hzz5eZBoUOgIucT6p0k0I2/view?usp=sharing). You build a LangChain application that answers questions about your own PDF, Word and Excel files and pictures, by text or by voice, and you measure how good its answers are. See [Programming Assignments](#programming-assignments).
-
-### Part 8: AI Agents and Agent Safety
-
-| Lec | Notebook | What you learn | Keys |
-|:--:|:--|:--|:--|
-| 39 | [From GenAI Apps to AI Agents](Notebooks/Lec_39_%28From_GenAI_Apps_to_AI_Agents%29.ipynb) | LLM apps, workflow design patterns, an AI agent with the ReAct loop | Groq |
-| 40 | [Agentic AI and Tool Calling I](Notebooks/Lec_40_%28Agentic_AI_and_Tool_Calling-I%29.ipynb) | What a tool is, the tool-call workflow, hosted built-in tools of OpenAI, Groq and OpenRouter, computer use and browser automation | Groq, OpenAI, OpenRouter |
-| 41 | [Agentic AI and Tool Calling II](Notebooks/Lec_41_%28Agentic_AI_and_Tool_Calling-II%29.ipynb) | Custom function tools step by step, a weather tool, a ReAct agent with native tool calling (Agent = Model + Harness) | Groq, Weather |
-| 42 | [Agent Permissions and Guardrails](Notebooks/Lec_42_%28Agent_Permissions_and_Guardrails%29.ipynb) | Dangerous tools with human approval, an attack lab, hardening the harness with guardrails and hooks | Groq, OpenAI |
-| 43 | [Sandboxing Agents: Containers and MicroVMs](Notebooks/Lec_43_%28Sandboxing_Agents_Containers_and_MicroVMs%29.ipynb) | What a sandbox is, a vulnerable agent inside a Docker container and inside a microVM sandbox, agentic security threats | Groq |
-
-### Part 9: Model Context Protocol (MCP)
-
-| Lec | Notebook | What you learn | Keys |
-|:--:|:--|:--|:--|
-| 44 | [Accessing MCP Servers in Claude Desktop](Notebooks/Lec_44_%28Accessing_MCP_Servers_in_Claude_Desktop%29.ipynb) | MCP clients and servers, the Claude ecosystem, remote and local MCP servers in Claude Desktop, Claude Desktop with Ollama-hosted models | – |
-| 45 | [Conceptual Understanding of MCP](Notebooks/Lec_45_%28Conceptual_Understanding_of_Model_Context_Protocol%29.ipynb) | Agentic protocols, why MCP, its architecture, transports, primitives, and communication life cycle; what is new in the 2026-07-28 specification | – |
-| 46 | [Creating, Deploying and Accessing your own MCP Servers](Notebooks/Lec_46_%28Creating_Deploying_and_Accessing_your_own_MCP_Servers%29.ipynb) | Building an MCP server with FastMCP, the MCP Inspector, deploying on Render, flight- and hotel-search servers | Weather |
-| 47 | [Accessing MCP Servers from Python](Notebooks/Lec_47_%28Accessing_Local_and_Remote_MCP_Servers_from_Python%29.ipynb) | Your program as the MCP host: local and remote servers, the low-level `mcp` SDK, an MCP-powered agent, provider-side MCP | Groq, OpenAI, Anthropic, HF, Weather |
-| 48 | [Deploy an Agent on Render](Notebooks/Lec_48_%28Deploy_Agent_on_Render_Access_from_Python%29.ipynb) | Turning an agent into a FastAPI web service, testing it locally, deploying it on Render, calling it from Python, production readiness | Groq |
-
-### Part 10: Skills, Multi-Agent Systems and Agent Frameworks
-
-| Lec | Notebook | What you learn | Keys |
-|:--:|:--|:--|:--|
-| 49 | [Extending AI Agents with Skills](Notebooks/Lec_49_%28Extending_AI_Agents_with_Skills%29.ipynb) | Agent skills and progressive disclosure, writing skills, skills in Claude Desktop, adding skill support to your own agent, skills vs. tools vs. MCP | Groq |
-| 50 | [Sub-Agents and Multi-Agent Systems](Notebooks/Lec_50_%28Sub_Agents_and_multi_agent_systems%29.ipynb) | Sub-agents from scratch, orchestrators, parallel sub-agents, handoffs; the **A2A protocol** (v1.0): Agent Cards, Tasks, Messages, Artifacts, an A2A server and client from scratch and with the official `a2a-sdk` | Groq |
-| 51 | [Building AI Agents using LangChain I](Notebooks/Lec_51_%28Building_AI_Agents_using_LangChain_Part_I%29.ipynb) | `create_agent()`: models, system prompts, tools, memory, images and audio, MCP servers, runtime context | Groq, OpenAI, Weather, HF |
-| 52 | [Building AI Agents using LangChain II](Notebooks/Lec_52_%28Building_AI_Agents_using_LangChain_Part_II%29.ipynb) | Middleware: long conversations, human approval, guardrails, dynamic agents, skills, sub-agents; a coding agent in one `create_agent()` | Groq, Weather |
-| 53 | [Building Deep Agents using LangChain](Notebooks/Lec_53_%28Building_Deep_Agents_using_LangChain%29.ipynb) | Deep agents: execution environments, context management, delegation and steering; a capstone attack on a coding agent; serving with `langgraph dev` | OpenAI, Groq, Weather |
-| 54 | [Building AI Agents using OpenAI Agents SDK](Notebooks/Lec_54_%28Building_AI_Agents_using_OpenAI_Agents_SDK%29.ipynb) | The OpenAI Agents SDK: agents, tools, memory, MCP, runtime context, human approval, guardrails, skills, agents as tools and handoffs | Groq, OpenAI, HF, Weather |
-
-> **Programming Assignment 4** comes here, at the end of stage 4: [Building an Agent Harness](https://drive.google.com/file/d/1O-orSYGizzioANTCquz04FJxv2tj3dfX/view?usp=sharing). You build your own AI coding agent with guardrails, a sandbox, skills, memory, sub-agents and MCP tools. See [Programming Assignments](#programming-assignments).
 
 <p align="right"><a href="#readme-top">↑ Back to top</a></p>
 
@@ -280,21 +245,14 @@ Click a title to open its handout, a PDF on Google Drive. Each handout is short:
 | 1 | [**Multimodal AI Assistant**](https://drive.google.com/file/d/1JTZuilOv_tKGzj3nEQ6WDqpP3l9qkEqw/view?usp=sharing)<br/>Project-1 · 9 pages<br/>group of 2 or 3 | A personal AI assistant with a web page, written with Gradio or with HTML, CSS, JavaScript and FastAPI. One menu switches it between local models (Ollama) and free cloud models. You build it as a team on GitHub, with branches, pull requests and releases.<br/>**Five versions:** chat → memory → voice → vision and OCR → drawing | Ollama, a free key from Groq, OpenRouter or Google AI Studio, a GitHub account for every member | Stage 1<br/>([Part 3](#part-3-multi-modality-and-evaluation)) |
 | 2 | [**Fine-Tuning a Small Language Model**](https://drive.google.com/file/d/1eD6IopWmaqb1rVGeVYFbdXNMunvTSK_N/view?usp=sharing)<br/>Project-2 · 9 pages<br/>individual | A model of under 2 billion parameters that learns one subject it knows nothing about. You make the dataset yourself, fine-tune the model with LoRA or QLoRA, and show with a before-and-after test what the fine-tuning changed.<br/>**Five phases:** dataset → test before → fine-tune → compare before and after → publish on Hugging Face | Google Colab (free T4 GPU) or Kaggle, a Hugging Face account, Ollama | Stage 2<br/>([Part 5](#part-5-fine-tuning)) |
 | 3 | [**Voice-Enabled Hybrid RAG Assistant**](https://drive.google.com/file/d/1ZA14AxV_I0Hzz5eZBoUOgIucT6p0k0I2/view?usp=sharing)<br/>Project-3 · 10 pages<br/>individual | A LangChain application that answers questions about your own documents of four kinds (PDF, Word, Excel and pictures) and names the source of every answer. You type or speak, and you read or listen.<br/>**Four versions:** lexical RAG with voice → semantic RAG → hybrid search, reranking and a comparison → evaluation with a golden dataset | Ollama, a microphone; a free Groq or OpenRouter key is optional | Stage 3<br/>([Part 7](#part-7-langchain-and-retrieval-augmented-generation)) |
-| 4 | [**Building an Agent Harness**](https://drive.google.com/file/d/1O-orSYGizzioANTCquz04FJxv2tj3dfX/view?usp=sharing)<br/>Project-4 · 22 pages<br/>individual | Your own AI coding agent for the terminal, a small relative of Claude Code, built with LangChain and Deep Agents.<br/>**Five versions:** coding agent → guardrails and a verification gate → deep agent in a Docker sandbox → skills and long-term memory → sub-agents and MCP tools | Ollama, Docker (from Version 3); a free Groq or OpenRouter key is optional | Stage 4<br/>([Part 10](#part-10-skills-multi-agent-systems-and-agent-frameworks)) |
 
-**How the four fit together.** The first three are three ways to give a model knowledge that it was not trained on. The fourth lets the model act.
-
-1. **Project-1 writes the knowledge into the prompt.** It is simple and it works, until the knowledge no longer fits in the context window.
-2. **Project-2 trains it into the weights** with LoRA or QLoRA, and measures what that changed.
-3. **Project-3 retrieves it** from your documents at the moment a question is asked.
-4. **Project-4 gives the model tools and a harness**, so that it plans, edits files, runs tests, and asks you before a risky command.
 
 **How to work on an assignment**
 
 - **Do them in order, each one after its stage.** A handout assumes the lectures of its stage, and the later handouts refer back to the earlier projects.
 - **Build one step at a time, and keep the old steps working.** Every step ends with a **Done when** check that tells you when it is finished. Before you release something new, check that everything old still runs.
 - **Know what you submit.** AI coding assistants (Lec_11A) are allowed within each handout's rules. Say where you used one, and be ready to explain every part of your work.
-- **You can do all four for free.** They run on local models with Ollama and on free tiers: Groq, OpenRouter, Google AI Studio, a Colab GPU and the Hugging Face Hub. All four need a free GitHub account: your repositories are private, with the course instructor as a collaborator, and no key may ever be committed to one.
+- **You can do all three for free.** They run on local models with Ollama and on free tiers: Groq, OpenRouter, Google AI Studio, a Colab GPU and the Hugging Face Hub. All four need a free GitHub account: your repositories are private, with the course instructor as a collaborator, and no key may ever be committed to one.
 
 <p align="right"><a href="#readme-top">↑ Back to top</a></p>
 
