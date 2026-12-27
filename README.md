@@ -42,11 +42,11 @@ Every notebook is self-contained, runs top to bottom, and uses **free tiers wher
 
 <table align="center">
 <tr>
-<td align="center"><b>56</b><br/>notebooks</td>
+<td align="center"><b>36</b><br/>notebooks</td>
 <td align="center"><b>11 parts</b><br/>in 4 stages</td>
 <td align="center"><b>4</b><br/>programming<br/>assignments</td>
 <td align="center"><b>40+</b><br/>open-weight models<br/>on your machine</td>
-<td align="center"><b>~1,300</b><br/>interview questions<br/>with answers</td>
+<td align="center"><b>~1,000</b><br/>interview questions<br/>with answers</td>
 <td align="center"><b>7</b><br/>API keys,<br/>5 of them free</td>
 </tr>
 </table>
@@ -63,21 +63,18 @@ By the end of the course you can:
 ### Course facts
 
 <table>
-<tr><td><b>Level</b></td><td>Undergraduate and graduate</td></tr>
+<tr><td><b>Level</b></td><td>Undergraduate</td></tr>
 <tr><td><b>Models in the cloud</b></td><td>OpenAI, Anthropic and Google (frontier models); Groq, OpenRouter and Hugging Face (open-weight models)</td></tr>
-<tr><td><b>Tools</b></td><td>Python 3.12, <code>uv</code>, Jupyter Lab, Hugging Face, Ollama, Gradio, LangChain, ChromaDB, MCP, Docker</td></tr>
+<tr><td><b>Tools</b></td><td>Python 3.12, <code>uv</code>, Jupyter Lab, Hugging Face, Ollama, Gradio, LangChain, ChromaDB</td></tr>
 <tr><td><b>Cost</b></td><td>Most of the course runs on free tiers. The lectures that use OpenAI or Anthropic models need pre-paid credit: about US$5 for each provider is enough for the whole course</td></tr>
-<tr><td><b>Programming assignments</b></td><td>Four, one at the end of each stage: a multimodal assistant, a fine-tuned model, a voice-enabled RAG assistant and an AI coding agent (see <a href="#programming-assignments">Programming Assignments</a>)</td></tr>
-<tr><td><b>Lecture slides</b></td><td><a href="https://arifbutt.me/courses">arifbutt.me/courses</a></td></tr>
-<tr><td><b>Video lectures</b></td><td><a href="https://youtube.com/learnwitharif">Learn with Arif on YouTube</a></td></tr>
+<tr><td><b>Programming assignments</b></td><td>Three, one at the end of each stage: a multimodal assistant, a fine-tuned model, and a voice-enabled RAG assistant. (see <a href="#programming-assignments">Programming Assignments</a>)</td></tr>
 </table>
 
 ## Table of Contents
 
-| The course | Setting up | Reference | About |
+| The course | Setting up | Reference |
 |:--|:--|:--|:--|
-| [About the Course](#about-the-course)<br/>[Course Roadmap](#course-roadmap)<br/>[How to Get the Most out of this Course](#how-to-get-the-most-out-of-this-course)<br/>[Lecture Catalog](#lecture-catalog)<br/>[Programming Assignments](#programming-assignments)<br/>[Models: in the Cloud and on Your Machine](#models-in-the-cloud-and-on-your-machine) | [Repository Structure](#repository-structure)<br/>[Prerequisites](#prerequisites)<br/>[Quick Start](#quick-start)<br/>[Detailed Setup](#detailed-setup)<br/>[API Keys](#api-keys-accounts-and-setup)<br/>[Optional Tools](#optional-tools-for-specific-lectures)<br/>[Google Colab](#running-the-notebooks-on-google-colab) | [Free Tiers and Rate Limits](#free-tiers-rate-limits-and-shared-servers)<br/>[Daily Workflow](#daily-workflow)<br/>[Troubleshooting](#troubleshooting) | [Contributing](#contributing)<br/>[Meet Your Instructor](#meet-your-instructor)<br/>[License](#license) |
-
+| [About the Course](#about-the-course)<br/>[Course Roadmap](#course-roadmap)<br/>[How to Get the Most out of this Course](#how-to-get-the-most-out-of-this-course)<br/>[Lecture Catalog](#lecture-catalog)<br/>[Programming Assignments](#programming-assignments)<br/>[Models: in the Cloud and on Your Machine](#models-in-the-cloud-and-on-your-machine) | [Repository Structure](#repository-structure)<br/>[Prerequisites](#prerequisites)<br/>[Quick Start](#quick-start)<br/>[Detailed Setup](#detailed-setup)<br/>[API Keys](#api-keys-accounts-and-setup)<br/>[Optional Tools](#optional-tools-for-specific-lectures)<br/>[Google Colab](#running-the-notebooks-on-google-colab) | [Free Tiers and Rate Limits](#free-tiers-rate-limits-and-shared-servers)<br/>[Daily Workflow](#daily-workflow)<br/>[Troubleshooting](#troubleshooting) | 
 ## Course Roadmap
 
 The course has **eleven parts** in **four stages**. Each stage builds on the one before it: first you *use* AI models, then you *understand and adapt* them, then you *connect them to your own data*, and finally you *let them act* as agents. Stages 1 to 3 are the **Generative AI** half of the course, and stage 4 is the **Agentic AI** half. Every stage ends with a [programming assignment](#programming-assignments): a complete project that you build yourself with what the stage taught.
