@@ -866,7 +866,7 @@ Assistant Professor, Department of Computer Science, FCCU, Lahore
 
 <table>
 <tr><td><b>Education</b></td><td>BS Mechanical Engineering UET, Lahore<br/>MS Mechatronics Engineering UET, Lahore<br/>MS Computer Engineering LUMS</td></tr>
-<tr><td><b>Experience</b></td><td>Worked in industry as Production Engineer<br/>Assistant Professor and HoD CS University of South Asia Lahore<br/>Founder member and CEO of <a href="https://excaliat.com/en">Excaliat</a> </a><br/>Co-Founder of <a href="https://tboxsolutionz.com/">Tbox Solutionz</a></td></tr>
+<tr><td><b>Experience</b></td><td>Worked in industry as Production Engineer<br/>Assistant Professor and HoD CS and EE University of South Asia Lahore<br/>Founder member and CEO of <a href="https://excaliat.com/en">Excaliat</a> </a><br/>Co-Founder of <a href="https://tboxsolutionz.com/">Tbox Solutionz</a></td></tr>
 <tr><td><b>Research interests</b></td><td>Embedded and real-time operating systems<br/>Vulnerability analysis, binary exploitation and exploit development<br/>AI-driven cybersecurity and securing AI systems</td></tr>
 <tr><td><b>Connect</b></td><td><a href="mailto:raufbutt@fccollege.edu.pk">raufbutt@fccollege.edu.pk</a> &nbsp; <a href="https://github.com/nandbins">GitHub</a> &nbsp;·&nbsp;<a href="https://huggingface.co/nandbins">Hugging Face</a></td></tr>
 </table>
