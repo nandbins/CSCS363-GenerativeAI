@@ -3,7 +3,7 @@
 <h1 align="center">Generative AI @ FCCU</h1>
 
 <p align="center">
-  <b>From your first API call to a language model, to AI agents that you build, secure, deploy and connect.</b><br/>
+  <b>From your first API call to a language model, to AI apps that you build, secure, deploy and connect.</b><br/>
   A hands-on course in 36 Jupyter notebooks by Muhammad Rauf Butt</a>,<br/>
   Department of Computer Science FCCU, Lahore.
 </p>
