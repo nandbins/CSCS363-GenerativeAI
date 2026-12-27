@@ -15,8 +15,6 @@
 
 <div align="center">
 
-[![Roadmap](https://img.shields.io/badge/Course%20Roadmap-open%20the%20page-brightgreen.svg)](https://arifpucit.github.io/agentic-ai-roadmap/)
-[![Course](https://img.shields.io/badge/Course-GenAI%20%26%20Agentic%20AI-blue.svg)](https://arifbutt.me/courses)
 [![Notebooks](https://img.shields.io/badge/Notebooks-56-informational.svg)](#lecture-catalog)
 [![Local models](https://img.shields.io/badge/Local%20open--weight%20models-40%2B-orange.svg)](#open-weight-models-that-run-on-your-machine)
 [![Python](https://img.shields.io/badge/Python-3.12-yellow.svg)](https://www.python.org/downloads/)
@@ -38,7 +36,7 @@
 
 ## About the Course
 
-This is the companion repository of the **Generative and Agentic AI** course by Dr. Muhammad Arif Butt (Department of Data Science, University of the Punjab). Its **56 hands-on Jupyter notebooks** (Lec_00 to Lec_54, plus Lec_11A) take you from your first API call to a large language model, through the internals of Transformers, fine-tuning and Retrieval-Augmented Generation, all the way to building, securing, deploying and connecting AI agents with MCP, skills, sub-agents, the A2A protocol and agent frameworks.
+This is the companion repository of the **Generative AI** course by Muhammad Rauf Butt ( Department of Computer Science FCCU). Its **36 hands-on Jupyter notebooks** (Lec_00 to Lec_34, plus Lec_11A) take you from your first API call to a large language model, through the internals of Transformers, fine-tuning and Retrieval-Augmented Generation, all the way to building, securing, and deploying AI applications.
 
 Every notebook is self-contained, runs top to bottom, and uses **free tiers wherever possible** (Groq, Hugging Face, Google AI Studio, OpenRouter). Along the way you also download **more than 40 open-weight models** and run them on your own computer, with no API key and no cost per call.
 
@@ -61,8 +59,6 @@ By the end of the course you can:
 - **Work across modalities.** Classify, detect, caption and generate images, transcribe and synthesise speech, and build and deploy apps around these models.
 - **Explain what happens inside.** Follow a prompt through tokenization, embeddings and the Transformer to the next token, and fine-tune a model with LoRA and QLoRA.
 - **Ground a model in your own data.** Build a RAG application with LangChain and a vector database, and evaluate its retrieval and its answers.
-- **Build agents that act safely.** Give a model tools and a ReAct loop, then protect it with permissions, guardrails, hooks and sandboxes.
-- **Connect and scale agents.** Use and build MCP servers, extend agents with skills and sub-agents, connect them with the A2A protocol, and build them with LangChain, Deep Agents and the OpenAI Agents SDK.
 
 ### Course facts
 
