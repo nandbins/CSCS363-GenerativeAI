@@ -413,14 +413,10 @@ The notebooks download more than 40 open-weight models and run them **on your ow
 
 ```
 Generative-and-Agentic-AI/
-├── Notebooks/                 # The 56 lecture notebooks (Lec_00 … Lec_54, plus Lec_11A)
-│   ├── mcp_demo_server/       # Lec_46: the course's own MCP server (FastMCP), deployed on Render
-│   ├── agent_service/         # Lec_48: an AI agent served with FastAPI and deployed on Render
-│   ├── a2a_agents/            # Lec_50: A2A servers, from scratch and with the official a2a-sdk
+├── Notebooks/                 # The 36 lecture notebooks (Lec_00 … Lec_34, plus Lec_11A)
 │   └── requirements.txt       # pip / Google Colab alternative to uv (exported from uv.lock)
 ├── data/                      # Datasets, documents and files that the notebooks read
-│   ├── audios/  videos/       # Audio and video samples for Lec_14 (audio also in Lec_30 and Lec_51)
-│   └── attack_lab_lec42_43/   # The (fake-secret) attack lab of Lec_42 and Lec_43
+│   └── audios/  videos/       # Audio and video samples for Lec_14 (audio also in Lec_30 and Lec_51)
 ├── images/                    # Figures embedded in the notebooks
 ├── models/                    # Created by Lec_08 and Lec_13 for model files (git-ignored)
 ├── Books/                     # Reference books
@@ -433,14 +429,13 @@ Generative-and-Agentic-AI/
 ```
 
 > [!NOTE]
-> The `keys/` folder is **not** in the repository: it is listed in `.gitignore` so that nobody ever commits their secrets. You create it yourself in [Step 4](#step-4-create-your-api-keys-file). Some notebooks also create working folders and files of their own (for example skill folders, sandboxes and server logs) and clean them up at the end.
+> The `keys/` folder is **not** in the repository: it is listed outside of the project folder so that nobody ever commits their secrets. You create it yourself in [Step 4](#step-4-create-your-api-keys-file). Some notebooks also create working folders and files of their own (for example skill folders, sandboxes and server logs) and clean them up at the end.
 
 ## Prerequisites
 
 **Knowledge**
 - Programming in Python
-- Hands-on understanding of machine learning
-- Deep learning concepts are a plus
+- A basic understanding of DL whcih we will cover in class.
 
 **Machine**
 - macOS, Linux or Windows
@@ -503,7 +498,7 @@ If the command is not found, your terminal has not picked up the new `PATH` yet:
 The repository also contains books, research articles and many figures, so its full history is large. Cloning only the latest snapshot is much faster:
 
 ```bash
-git clone --depth 1 https://github.com/arifpucit/Generative-and-Agentic-AI.git
+git clone --depth 1 https://github.com/nandbins/CSCS363-GenerativeAI.git
 cd Generative-and-Agentic-AI
 ```
 
@@ -762,16 +757,7 @@ Most notebooks need nothing beyond `uv sync` and your API keys. A few lectures u
 | **Google Colab** and **Kaggle** (free GPUs) | Lec_05 (both), the training lectures Lec_24–26 (Colab) | <https://colab.research.google.com> with a Google account; <https://www.kaggle.com> (its GPU needs a phone-verified account) |
 | **Ollama** | Lec_08 (local LLMs), Lec_09, 11 and 30 (local models in apps and LangChain), Lec_11A (`ollama launch` for coding agents), Lec_24–26 (running your fine-tuned GGUF), Lec_44 (Claude Desktop with Ollama models); optional in Lec_12 | <https://ollama.com/download>, then e.g. `ollama pull llama3.2:1b` |
 | **Claude Code** | Lec_11A (coding agents) | macOS/Linux: `curl -fsSL https://claude.ai/install.sh \| bash` · Windows (PowerShell): `irm https://claude.ai/install.ps1 \| iex` (see <https://code.claude.com/docs/en/setup>); needs a Claude subscription or an Anthropic Console account. Without one, Lec_11A shows how to run it on open models through Ollama |
-| **VS Code, GitHub CLI, Git LFS, Freebuff** (a free coding agent) | Lec_00 (its Step 1 installs them) | The install commands for macOS and Windows are in Lec_00, Section 2, Step 1 |
-| **Claude Desktop** | Lec_44, 45, 46, 49 (MCP servers and skills in a chat app) | <https://claude.ai/download> |
-| **Node.js (LTS, 22.19 or newer)** | Lec_44–47 (`npx`-based MCP servers, the MCP Inspector) | <https://nodejs.org> |
-| **Docker Desktop** (or OrbStack / Colima) and Docker's **`sbx`** | Lec_43 (agents in containers and microVM sandboxes), Lec_53 Example 5 (Docker only) | <https://www.docker.com/products/docker-desktop/>; `sbx`: `brew install docker/tap/sbx` (macOS) or `winget install Docker.sbx` (Windows) |
-| **GitHub** and **Render** accounts | Lec_10 (Render alternative to Spaces), Lec_46 (deploying an MCP server), Lec_48 (deploying an agent service) | <https://github.com/signup>, <https://render.com> (free plan) |
-| **MySQL Server** + Workbench | Lec_27 | <https://dev.mysql.com/downloads/> |
-| **MongoDB** + `mongosh` + Compass | Lec_28 | [MongoDB Community Server](https://www.mongodb.com/try/download/community) on `localhost:27017`, or a free [Atlas](https://www.mongodb.com/atlas) cluster |
-| **ffmpeg** | Lec_14 (audio processing) | macOS: `brew install ffmpeg` · Ubuntu/Debian: `sudo apt install ffmpeg` · Windows: [download](https://ffmpeg.org/download.html) and add it to `PATH` |
-| **Playwright browser** | Lec_40 (browser automation bonus) | `uv run playwright install chromium` |
-| **NLTK data** | Lec_16 (classical tokenizers) | `uv run python -c "import nltk; nltk.download('punkt_tab')"` |
+| **VS Code, GitHub CLI, Git LFS, Freebuff** (a free coding agent) | Lec_00 (its Step 1 installs them) | The install commands for macOS and Windows are in Lec_00, 
 
 > [!TIP]
 > **No GPU?** That is fine. Everything except the training runs of Lec_24 to Lec_26 works on a CPU. For those, use Google Colab with a free T4 GPU (Lec_05 shows how); Lec_26 (Unsloth) in particular expects Linux with an NVIDIA GPU.
@@ -807,7 +793,7 @@ Store your API keys in Colab's **Secrets** panel (🔑 icon) instead of a `.env`
 You run `uv sync` once. From then on:
 
 ```bash
-cd Generative-and-Agentic-AI
+cd <Your project folder on your machine>
 uv run jupyter lab
 ```
 
@@ -875,14 +861,14 @@ Found a problem or have a suggestion? Feel free to:
 
 ## Meet Your Instructor
 
-**Dr. Muhammad Arif Butt**<br/>
-Assistant Professor, Department of Data Science, University of the Punjab, Lahore
+**Muhammad Rauf Butt**<br/>
+Assistant Professor, Department of Computer Science, FCCU, Lahore
 
 <table>
-<tr><td><b>Education</b></td><td>Graduate of the Pakistan Military Academy, Kakul<br/>MPhil Computer Science, University of the Punjab, Lahore<br/>PhD Computer Science, University of the Punjab, Lahore</td></tr>
-<tr><td><b>Experience</b></td><td>Pakistan Army: field, staff and instructional posts<br/>Assistant Professor, Department of Data Science<br/>Founder of <a href="https://excaliat.com/en">Excaliat</a> and of <a href="https://falconhunt.org/">FalconHunt</a><br/>Co-Founder of <a href="https://tboxsolutionz.com/">Tbox Solutionz</a></td></tr>
+<tr><td><b>Education</b></td><td>BS Mechanical Engineering UET, Lahore<br/>MS Mechatronics Engineering UET, Lahore<br/>MS Computer Engineering LUMS</td></tr>
+<tr><td><b>Experience</b></td><td>Worked in industry as Production Engineer<br/>Assistant Professor and HoD CS University of South Asia Lahore<br/>Founder member and CEO of <a href="https://excaliat.com/en">Excaliat</a> </a><br/>Co-Founder of <a href="https://tboxsolutionz.com/">Tbox Solutionz</a></td></tr>
 <tr><td><b>Research interests</b></td><td>Embedded and real-time operating systems<br/>Vulnerability analysis, binary exploitation and exploit development<br/>AI-driven cybersecurity and securing AI systems</td></tr>
-<tr><td><b>Connect</b></td><td><a href="mailto:arif@pucit.edu.pk">arif@pucit.edu.pk</a> &nbsp;·&nbsp; <a href="https://arifbutt.me">Website</a> &nbsp;·&nbsp; <a href="https://youtube.com/learnwitharif">YouTube</a> &nbsp;·&nbsp; <a href="https://github.com/arifpucit">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/dr-arif-butt/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://huggingface.co/arif-butt">Hugging Face</a></td></tr>
+<tr><td><b>Connect</b></td><td><a href="mailto:raufbutt@fccollege.edu.pk">raufbutt@fccollege.edu.pk</a> &nbsp; <a href="https://github.com/nandbins">GitHub</a> &nbsp;·&nbsp;<a href="https://huggingface.co/nandbins">Hugging Face</a></td></tr>
 </table>
 
 ## License
