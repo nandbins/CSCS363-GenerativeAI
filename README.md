@@ -93,9 +93,7 @@ Click a part number to jump to its lectures in the [Lecture Catalog](#lecture-ca
 | 2&nbsp;·&nbsp;Understand | [5](#part-5-fine-tuning) | Lec_22 – Lec_26 | **Fine-tuning** | LoRA, quantization, QLoRA; fine-tuning TinyLlama with PEFT, TRL and Unsloth |
 | 3&nbsp;·&nbsp;Connect | [6](#part-6-databases) | Lec_27 – Lec_29 | **Databases** | SQL, NoSQL and vector databases: MySQL, SQLite, MongoDB, ChromaDB |
 | 3&nbsp;·&nbsp;Connect | [7](#part-7-langchain-and-retrieval-augmented-generation) | Lec_30 – Lec_38 | **LangChain and RAG** | models, prompts, memory, chains, loaders, splitters, vector stores, retrievers; building and evaluating RAG apps |
-| 4&nbsp;·&nbsp;Act | [8](#part-8-ai-agents-and-agent-safety) | Lec_39 – Lec_43 | **AI agents and their safety** | from LLM apps to agents, tool calling, ReAct; permissions, guardrails, hooks; sandboxing with containers and microVMs |
-| 4&nbsp;·&nbsp;Act | [9](#part-9-model-context-protocol-mcp) | Lec_44 – Lec_48 | **Model Context Protocol (MCP)** | MCP in Claude Desktop, MCP concepts, building and deploying MCP servers, MCP clients in Python, deploying an agent as a web service |
-| 4&nbsp;·&nbsp;Act | [10](#part-10-skills-multi-agent-systems-and-agent-frameworks) | Lec_49 – Lec_54 | **Skills, multi-agent systems and frameworks** | agent skills, sub-agents and the A2A protocol; LangChain agents, Deep Agents and the OpenAI Agents SDK |
+
 
 <p align="right"><a href="#readme-top">↑ Back to top</a></p>
 
