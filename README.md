@@ -79,7 +79,7 @@ By the end of the course you can:
 
 The course has **eleven parts** in **three stages**. Each stage builds on the one before it: first you *use* AI models, then you *understand and adapt* them, and finally you *connect them to your own data*. Every stage ends with a [programming assignment](#programming-assignments): a complete project that you build yourself with what the stage taught.
 
-<p align="center"><img src="F:/Gen_AI_CSCS-363/images/readme-fig-01.png" width="100%" alt="The course roadmap: 36 notebooks in 11 parts and 3 stages, each stage ending with a programming assignment"></p>
+<p align="center"><img src="images/readme-fig-01.png" width="100%" alt="The course roadmap: 36 notebooks in 11 parts and 3 stages, each stage ending with a programming assignment"></p>
 
 Click a part number to jump to its lectures in the [Lecture Catalog](#lecture-catalog). 
 
